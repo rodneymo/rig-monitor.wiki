@@ -20,7 +20,7 @@ Top-10 GPUs with highest fan speed
 * GPU_ID
 * GPU_FAN
 
-# Graphs
+# Graph Panels
 ## HASHRATE
 History graph with total HR, aggregated per coin ( irrespective of miner)
 * RIG_ID
@@ -74,7 +74,7 @@ Power consumption per rig
 Power consumption (Total)
 * SUM OF RIGS POWER USAGE
 
-# Singlestat
+# Singlestat Panels
 
 ## Generic
 ACTIVE GPUS
