@@ -32,10 +32,11 @@ Power consumption graph (Total)
 Farm overview (table) 
 * RIG_ID
 * INSTALLED GPUS/ ACTIVE GPUS
+* ONLINE
 * AVG HR / TARGET HR
 * AVG HR DCOIN / TARGET HR DCOIN
 * POWER USAGE / MAX POWER
-* MINING TIME 
+* UPTIME/MINING TIME 
 
 ## GPU (table)
 Top-10 GPUs with highest temp
@@ -120,7 +121,14 @@ Coinmarket graph
 * VOLUME
 * MARKET CAP
 
-Profitability
+Coinmarket table
+* CRYTPO SYMBOL
+* BTC VALUE
+* QUOTE CURRENCY VALUE
+* VOLUME
+* MARKET CAP
+
+Profitability (graph plus table or singlestat)
 * 24h/7d/30d COST
 * 24h/7d/30d PROFITABILITY IN COIN
 * 24h/7d/30d PROFITABILITY IN BTC 
