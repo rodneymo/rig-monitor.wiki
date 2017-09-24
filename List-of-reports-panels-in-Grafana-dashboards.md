@@ -69,6 +69,42 @@ Bar graph showing GPUs w/ bad shares
 * RIG_ID/GPU_ID
 * GPU_INVALID_SHARES/(GPU_INVALID_SHARES+GPU_VALID_SHARES+GPU_STALE_SHARES)
 
+# Pools
+
+Network
+* COIN
+* Network hash
+* Pool hash
+* Difficulty
+* Block time
+
+Hashrate graph
+* reportedHashrate
+* currentHashrate
+* averageHashrate
+* pool_hashrate
+* network_hashrate
+
+Shares
+* validShares
+* invalidShares
+* staleShares
+
+Workers
+* activeWorkers
+
+Balance (table)
+* confirmed (but not paid)
+* unconfirmed
+
+Revenue graph
+* coinsPerMin
+* usdPerMin (or other currency. That will require data correlation with coinmarket)
+* btcPerMin
+
+Payments graph
+* amount (some pool credits) 
+
 # Market and profitability
 
 Coinmarket graph
@@ -78,46 +114,8 @@ Coinmarket graph
 * VOLUME
 * MARKET CAP
 
-Profitability
-* CRYTPO SYMBOL
-* BTC VALUE
-* QUOTE CURRENCY VALUE
-* POWER COSTS (KWH) (HIDDEN)
-* LAST 24 SHARES
-* COINS PER SHARE
+Profitability (24H, 7 DAY, MONTH)
+* 24 HR COST
 * 24 HR PROFITABILITY IN COIN
 * 24 HR PROFITABILITY IN BTC 
 * 24 HR PROFITABILITY IN QUOTE CURRENCY 
-
-# Pools
-
-## Ethermine
-
-Ethermine hashrate
-* reportedHashrate
-* currentHashrate
-* averageHashrate
-
-Ethermine shares
-* validShares
-* invalidShares
-* staleShares=\(.staleShares)
-
-Ethermine workers
-* activeWorkers
-
-Ethermine balance (table)
-* unpaid
-* unconfirmed
-
-Ethermine revenue graph
-* coinsPerMin
-* usdPerMin (or other currency. That will require data correlation with coinmarket)
-* btcPerMin
-
-Ethermine payments graph
-* amount
-
-## Nanopool
-
-## MPOS-based pools
