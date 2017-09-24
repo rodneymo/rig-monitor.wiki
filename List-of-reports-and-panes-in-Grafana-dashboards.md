@@ -93,6 +93,31 @@ Profitability
 
 ## Ethermine
 
+Ethermine hashrate
+* reportedHashrate
+* currentHashrate
+* averageHashrate
+
+Ethermine shares
+* validShares
+* invalidShares
+* staleShares=\(.staleShares)
+
+Ethermine workers
+* activeWorkers
+
+Ethermine balance (table)
+* unpaid
+* unconfirmed
+
+Ethermine revenue graph
+* coinsPerMin
+* usdPerMin (or other currency. That will require data correlation with coinmarket)
+* btcPerMin
+
+Ethermine payments graph
+* amount
+
 ## Nanopool
 
 ## MPOS-based pools
