@@ -1,7 +1,6 @@
 # Table Panels
 
-## Overview
-
+## Generic
 Farm overview 
 * RIG_ID
 * INSTALLED GPUS/ ACTIVE GPUS
@@ -10,6 +9,7 @@ Farm overview
 * POWER USAGE / MAX POWER
 * MINING TIME 
 
+## GPU
 Top-10 GPUs with highest temp
 * RIG_ID
 * GPU_ID
@@ -21,6 +21,15 @@ Top-10 GPUs with highest fan speed
 * GPU_FAN
 
 # Graphs
+## HASHRATE
+History graph with total HR, aggregated per coin ( irrespective of miner)
+* RIG_ID
+* TOTAL HR
+
+History graph with total HR per rig
+* RIG_ID
+* TOTAL HR
+* TOTAL HR DCOIN (if applicable)
 
 ## Shares
 History graph showing total shares per rig
@@ -49,6 +58,13 @@ Power consumption (Total)
 
 ## Singlestat
 ACTIVE GPUS
-TOTAL 
+* SUM ACTIVE GPUS / SUM OF INSTALLED GPUS
+
+TOTAL HR
+* SUM OF HR (per coin)
+
 TOTAL HR (%)
+* SUM OF HR / TARGET HR (per coin) 
+
 POWER USAGE
+* SUM OF HPOWER USAGE / SUM OF MAX POWER
