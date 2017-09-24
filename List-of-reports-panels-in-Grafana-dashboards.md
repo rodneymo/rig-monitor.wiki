@@ -1,6 +1,6 @@
 The information below is organized the following way:
 <report>
-* <data point>
+* \<data point
 * <data point>
 * ...
 # Farm
