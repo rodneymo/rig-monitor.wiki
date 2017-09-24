@@ -1,7 +1,29 @@
-# Table Panels
+# Farm
 
-## Generic
-Farm overview 
+## Generic 
+ACTIVE GPUS (singlestat)
+* SUM ACTIVE GPUS / SUM OF INSTALLED GPUS
+
+TOTAL HR (singlestat)
+* SUM OF HR (per coin)
+
+TOTAL HR (%) (singlestat)
+* SUM OF HR / TARGET HR (per coin) 
+
+POWER USAGE (singlestat)
+* SUM OF HPOWER USAGE / SUM OF MAX POWER
+
+## Environment/data center
+Power consumption graph per rig
+* RIG_ID
+* POWER USAGE
+
+Power consumption graph (Total)
+* SUM OF RIGS POWER USAGE
+
+# Miner
+## RIG
+Farm overview (table) 
 * RIG_ID
 * INSTALLED GPUS/ ACTIVE GPUS
 * AVG HR / TARGET HR
@@ -9,18 +31,17 @@ Farm overview
 * POWER USAGE / MAX POWER
 * MINING TIME 
 
-## GPU
+## GPU (table)
 Top-10 GPUs with highest temp
 * RIG_ID
 * GPU_ID
 * GPU_TEMP
 
-Top-10 GPUs with highest fan speed
+Top-10 GPUs with highest fan speed (table)
 * RIG_ID
 * GPU_ID
 * GPU_FAN
 
-# Graph Panels
 ## HASHRATE
 History graph with total HR, aggregated per coin ( irrespective of miner)
 * RIG_ID
@@ -30,6 +51,25 @@ History graph with total HR per rig
 * RIG_ID
 * TOTAL HR
 * TOTAL HR DCOIN (if applicable)
+
+## Shares
+History graph showing total shares per rig
+* RIG_ID
+* TOTAL_VALID_SHARES
+* TOTAL_STALE_SHARES
+* TOTAL_INVALID_SHARES
+
+History graph showing GPUs w/ bad shares
+* RIG_ID/GPU_ID
+* GPU_VALID_SHARES
+* GPU_STALE_SHARES
+* GPU_INVALID_SHARES
+
+Bar graph showing GPUs w/ bad shares
+* RIG_ID/GPU_ID
+* GPU_INVALID_SHARES/(GPU_INVALID_SHARES+GPU_VALID_SHARES+GPU_STALE_SHARES)
+
+# Market and profitability
 
 Coinmarket graph
 * CRYTPO SYMBOL
@@ -49,42 +89,10 @@ Profitability
 * 24 HR PROFITABILITY IN BTC (LAST 24 SHARES * COINS PER SHARE * BTC VALUE - POWER COSTS * 24)
 * 24 HR PROFITABILITY IN QUOTE CURRENCY (LAST 24 SHARES * COINS PER SHARE * QUOTE_CURRENCY_VALUE - POWER COSTS * 24)
 
-## Shares
-History graph showing total shares per rig
-* RIG_ID
-* TOTAL_VALID_SHARES
-* TOTAL_STALE_SHARES
-* TOTAL_INVALID_SHARES
+# Pools
 
-History graph showing GPUs w/ bad shares
-* RIG_ID/GPU_ID
-* GPU_VALID_SHARES
-* GPU_STALE_SHARES
-* GPU_INVALID_SHARES
+## Ethermine
 
-Bar graph showing GPUs w/ bad shares
-* RIG_ID/GPU_ID
-* GPU_INVALID_SHARES/(GPU_INVALID_SHARES+GPU_VALID_SHARES+GPU_STALE_SHARES)
+## Nanopool
 
-## Power
-Power consumption per rig
-* RIG_ID
-* POWER USAGE
-
-Power consumption (Total)
-* SUM OF RIGS POWER USAGE
-
-# Singlestat Panels
-
-## Generic
-ACTIVE GPUS
-* SUM ACTIVE GPUS / SUM OF INSTALLED GPUS
-
-TOTAL HR
-* SUM OF HR (per coin)
-
-TOTAL HR (%)
-* SUM OF HR / TARGET HR (per coin) 
-
-POWER USAGE
-* SUM OF HPOWER USAGE / SUM OF MAX POWER
+## MPOS-based pools
