@@ -1,5 +1,5 @@
 The information below is organized the following way:
-<report>
+\<repor\t>
 * \<data point\>
 * \<data point\>
 * ...
