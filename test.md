@@ -1,5 +1,5 @@
-|   | hashrate (total_hr)  | coin hashrate (total_dcoin_hr) | valid shares  | invalid shares  |  stale shares |
-|---|---|---|---|---|---|
-| claymore  |   |   |   |   ||
-| ewbf  |   |   |   |   ||
-|  sgminer |   |   |   |  | |
+|   | total_hr | total_shares | rej_shares  | avg_hr_1m  |
+|---|----------|--------------|-------------|------------|
+| claymore  |   |   |   |   |
+| ewbf  |   |   |   |   |
+|  sgminer |   |   |   |   |
