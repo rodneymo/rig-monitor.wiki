@@ -1,6 +1,6 @@
 **miner_system**
 
-||	miner_system	|	field name	|	claymore (html)	|	ewbf	|	sgmier (json)	|
+|	miner_system	|	field name	|	claymore (html)	|	ewbf	|	sgmier (json)	|
 |	-------------------------	|	-------------------------	|	-------------------------	|	-------------------------	|	-------------------------	|
 |	hashrate	|	hr	|	ETH - Total Speed	|	sum of all GPU speed_sps	|	.summary[0].SUMMARY[0]."MHS 5s"	|
 |	hashrate (dcoin)*	|	hr_dcoin	|	<dcoin> - Total Speed	|	-	|	-	|
